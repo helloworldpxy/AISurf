@@ -1,0 +1,19 @@
+# 核心依赖
+torch>=2.0.0
+numpy>=1.24.0
+opencv-python>=4.8.0
+mss>=9.0.0
+pyautogui>=0.9.54
+pygetwindow>=0.0.9
+keyboard>=0.13.5
+
+# Selenium（读取游戏 DOM 状态）
+selenium>=4.20.0
+webdriver-manager>=4.0.0
+
+# 可选：Windows 加速
+# dxcam>=0.4.0
+# pydirectinput>=1.0.4
+
+# 可选：训练可视化
+# matplotlib>=3.6.0

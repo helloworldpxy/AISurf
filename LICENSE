@@ -1,0 +1,98 @@
+# PolyForm Noncommercial License 1.0.0
+
+<https://polyformproject.org/licenses/noncommercial/1.0.0>
+
+## Acceptance
+
+In order to get any license under these terms, you must agree
+to them as both strict obligations and conditions to all
+your licenses.
+
+## Copyright License
+
+The licensor grants you a copyright license to do
+everything you might do with the software that would
+otherwise infringe the licensor's copyright in it for any
+purpose permitted in **Section 2**. However, you may only
+make changes or new works based on the software according to
+**Section 3**, and you may only distribute the software
+according to **Section 4**.
+
+## Purpose
+
+Each license under these terms permits use of the software
+for **noncommercial purposes** only.  Use for any purpose
+that is **commercially competitive** with the licensor's
+business or any related business of the licensor is not
+permitted. This includes, but is not limited to:
+
+- **Use in competitions, contests, or hackathons** without
+  explicit written authorization from the author
+- Use in any product or service that you sell
+- Use for consulting or contractor work
+- Use for advertising or marketing purposes
+
+## Changes and New Works
+
+If you distribute modifications or new works based on the
+software, you must:
+
+1. Keep intact all copyright notices for the software
+2. Carry prominent notices stating that you changed the
+   software
+3. Keep intact all references to this license
+4. Give all recipients a copy of this license along with
+   the software
+
+## Distribution
+
+You may distribute the software to others, provided that:
+
+1. You do so only for noncommercial purposes
+2. You include a complete copy of this license
+3. You do not charge a fee for the software itself
+
+## Noncommercial Definition
+
+"Noncommercial" means primarily intended for or directed
+towards commercial advantage or monetary compensation.
+For purposes of this license, the following uses are
+considered noncommercial:
+
+- Personal use and learning
+- Academic research (non-funded or with no commercial output)
+- Contributing to open source projects under compatible licenses
+- Teaching and educational purposes
+
+## Competition and Contest Clause
+
+**Any use of this software, its code, architecture, trained
+models, or derivatives thereof in programming competitions,
+AI competitions, game bot competitions, hackathons, or
+similar events requires explicit written permission from the
+author. Unauthorized competition use constitutes a license
+violation.**
+
+## No Warranty
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS
+OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR
+OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+## Limitation of Liability
+
+In no event will the licensor be liable to you for any
+damages of any kind arising out of or relating to use of
+the software, including any direct, indirect, special,
+incidental, or consequential damages.
+
+## Contact
+
+For commercial licensing inquiries or competition authorization
+requests, please contact the author through the project's
+GitHub repository.
